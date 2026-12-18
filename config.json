@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "announcementsEnabled": true,
+  "catalogueRefreshMinutes": 60,
+  "defaultPlaybackSpeed": 1.0
+}
