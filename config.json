@@ -2,5 +2,22 @@
   "schemaVersion": 1,
   "announcementsEnabled": true,
   "catalogueRefreshMinutes": 60,
-  "defaultPlaybackSpeed": 1.0
+  "defaultPlaybackSpeed": 1.0,
+  "adsEnabled": true,
+  "bannerAdEnabled": true,
+  "mediumRectangleAdEnabled": true,
+  "interstitialAdEnabled": true,
+  "appOpenAdEnabled": true,
+  "rewardedAdEnabled": true,
+  "nativeAdEnabled": true,
+  "rewardedInterstitialAdEnabled": true,
+  "appOpenIntervalDays": 3,
+  "interstitialTriggerThreshold": 7,
+  "rewardedFreeCollections": 5,
+  "bannerAdUnitId": "ca-app-pub-5096224919078346/2028389074",
+  "interstitialAdUnitId": "ca-app-pub-5096224919078346/9962719418",
+  "appOpenAdUnitId": "ca-app-pub-5096224919078346/3457020817",
+  "rewardedAdUnitId": "ca-app-pub-5096224919078346/7531997193",
+  "nativeAdUnitId": "ca-app-pub-5096224919078346/3477202110",
+  "rewardedInterstitialAdUnitId": "ca-app-pub-5096224919078346/7204694134"
 }
