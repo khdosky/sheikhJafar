@@ -1,4 +1,13 @@
 {
   "schemaVersion": 1,
-  "announcements": []
+  "announcements": [
+    {
+      "id": "announcement_002",
+      "enabled": true,
+      "title": "New Tafseer Uploaded!",
+      "message": "Listen to the newly added Tafseer recordings today.",
+      "collectionId": "",
+      "trackId": ""
+    }
+  ]
 }
